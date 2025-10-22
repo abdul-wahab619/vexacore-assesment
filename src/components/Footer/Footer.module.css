@@ -1,0 +1,16 @@
+.footer {
+  text-align: center;
+  padding: 10px 0;
+  transition: background-color 0.3s, color 0.3s;
+  margin-top: auto;
+}
+
+.footer.light {
+  background-color: #eee;
+  color: #222;
+}
+
+.footer.dark {
+  background-color: #111;
+  color: #fff;
+}

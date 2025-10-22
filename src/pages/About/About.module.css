@@ -1,0 +1,21 @@
+.container {
+    padding: 20px;
+  }
+  
+  .section {
+    margin-bottom: 30px;
+    border-left: 4px solid gray;
+    padding-left: 12px;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  :global(.light) .section {
+    background-color: #f8f8f8;
+    color: #222;
+  }
+  
+  :global(.dark) .section {
+    background-color: #222;
+    color: #fff;
+  }
+  
